@@ -13,7 +13,11 @@ I help local businesses create SEO-focused website content that attracts search 
 | 140+ | 12+ | 4 |
 |:---:|:---:|:---:|
 | SEO content projects | Industries covered | Markets (USA, UK, UAE, Europe) |
+## 🆕 What I'm Working On (December 2026)
 
+- ✍️ Writing human-first SEO content for local businesses, SaaS and tool-based websites
+- 🤖 Helping brands get found in AI search (AEO & GEO). Google's AI Overview now shows my own profile when you search my name
+- 🛒 Now offering my services on Legiit, where you can order directly with clear packages and delivery times
 ---
 
 ### ✍️ What I write
@@ -64,3 +68,14 @@ Healthcare and rheumatology · Aesthetics and wellness · Hair restoration · HV
 [![Portfolio](https://img.shields.io/badge/Portfolio-farhat--shaheen.github.io-222222?logo=github)](https://farhat-shaheen.github.io)
 
 📍 Bahawalpur, Pakistan · Working remotely with clients worldwide
+## 🤝 Work With Me
+
+Need help with your website content? Pick the service that fits your business:
+
+- 📍 **Local service business?** [SEO content that helps you rank in your area and bring in calls](https://legiit.com/seofarhat/write-seo-content-for-local-businesses)
+- 🏠 **Homepage or service pages not converting?** [Website copywriting that turns visitors into customers](https://legiit.com/seofarhat/website-copywriting-for-homepages-service-pages)
+- 💻 **SaaS or tool-based website?** [SEO blogs and tool pages built around real search intent](https://legiit.com/seofarhat/write-seo-blogs-tool-pages-for-saas-websites)
+- 🤖 **Want to show up in Google AI Overviews and ChatGPT?** [AEO & GEO blog posts optimized for AI search](https://legiit.com/seofarhat/aeo-geo-blog-posts-optimized-for-ai-search)
+
+💼 Prefer to talk first? Connect with me on [LinkedIn](https://www.linkedin.com/in/farhat-shaheen-seo-contentwriter)
+🌐 See more of my work: [farhat-shaheen.github.io](https://farhat-shaheen.github.io)
