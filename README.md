@@ -3,6 +3,7 @@
 ### Local SEO Content Writer for Service-Based Businesses
 
 I help local businesses create SEO-focused website content that attracts search traffic, explains services clearly, and turns visitors into leads. I write homepages, service pages, location pages, condition pages, and blogs for businesses across the **USA, UK, UAE, and Europe**.
+SEO Content Strategist with 2+ years of experience and 140+ delivered projects for service-based businesses.
 
 🌐 **Portfolio website:** [farhat-shaheen.github.io](https://farhat-shaheen.github.io)
 
@@ -10,7 +11,7 @@ I help local businesses create SEO-focused website content that attracts search 
 
 ### 📊 By the numbers
 
-| 140+ | 12+ | 4 |
+| 140+ | 15+ | 4 |
 |:---:|:---:|:---:|
 | SEO content projects | Industries covered | Markets (USA, UK, UAE, Europe) |
 ## 🆕 What I'm Working On (December 2026)
