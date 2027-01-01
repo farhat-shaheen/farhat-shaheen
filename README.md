@@ -1,9 +1,10 @@
 # Hi, I'm Farhat Shaheen 👋
 
-### Local SEO Content Writer for Service-Based Businesses
+### SEO Content Writer & Link Building Specialist
 
-I help local businesses create SEO-focused website content that attracts search traffic, explains services clearly, and turns visitors into leads. I write homepages, service pages, location pages, condition pages, and blogs for businesses across the **USA, UK, UAE, and Europe**.
-SEO Content Strategist with 2+ years of experience and 140+ delivered projects for service-based businesses.
+I help local businesses create SEO-focused website content that attracts search traffic, explains services clearly, and turns visitors into leads. I write homepages, service pages, location pages, condition pages, and blogs for businesses across the **USA, UK, UAE, and Europe**. SEO Content Strategist with 2+ years of experience and 140+ delivered projects for service-based businesses.
+
+Since September 2026, I also build clean, relevant backlinks for tool-based websites: **100+ links** through forum, community, cloud stacking and entity stacking methods.
 
 🌐 **Portfolio website:** [farhat-shaheen.github.io](https://farhat-shaheen.github.io)
 
